@@ -1,0 +1,227 @@
+.hero {
+  min-height: 600px;
+  padding: 80px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: #faf8f5;
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(250, 248, 245, 0.98) 0%,
+      rgba(250, 248, 245, 0.85) 35%,
+      rgba(250, 248, 245, 0.15) 75%
+    ),
+    url("../../../public/Luxury\ Shopping\ Still\ Life\ in\ Warm\ Neutrals.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.heroContent {
+  max-width: 600px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: #d97745;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.heroContent h1 {
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1.1;
+  color: #171717;
+  margin-bottom: 25px;
+}
+
+.heroContent h1 span {
+  color: #d97745;
+}
+
+.heroContent p {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.heroActions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.shopButton {
+  background: #d97745;
+  color: #ffffff;
+  padding: 15px 28px;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.shopButton:hover {
+  background: #b95d30;
+}
+
+.aboutButton {
+  color: #171717;
+  font-weight: 600;
+}
+
+.heroImage {
+  flex: 1;
+  min-height: 350px;
+}
+
+.categoriesSection {
+  padding: 80px 5%;
+}
+
+.sectionHeading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.sectionHeading span {
+  color: #d97745;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sectionHeading h2 {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.sectionHeading p {
+  color: #777;
+}
+
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.featuredSection {
+  padding: 80px 5%;
+  background: #faf8f5;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.skeletonCard {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  padding-bottom: 18px;
+}
+
+.skeletonImage {
+  width: 100%;
+  height: 220px;
+  background: linear-gradient(90deg, #eeeeee 25%, #f7f7f7 50%, #eeeeee 75%);
+  background-size: 200% 100%;
+  animation: skeletonLoading 1.5s infinite;
+}
+
+.skeletonInfo {
+  padding: 15px;
+}
+
+.skeletonTitle {
+  width: 85%;
+  height: 16px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  background: #eeeeee;
+  animation: skeletonLoading 1.5s infinite;
+}
+
+.skeletonPrice {
+  width: 40%;
+  height: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  background: #eeeeee;
+  animation: skeletonLoading 1.5s infinite;
+}
+
+.skeletonButton {
+  width: 100%;
+  height: 38px;
+  border-radius: 6px;
+  background: #eeeeee;
+  animation: skeletonLoading 1.5s infinite;
+}
+
+@keyframes skeletonLoading {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .productsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .productsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .categoriesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .categoriesGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    background-position: 65% center;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 65px 5%;
+  }
+
+  .heroActions {
+    justify-content: center;
+  }
+
+  .heroImage {
+    width: 100%;
+    min-height: 250px;
+  }
+}

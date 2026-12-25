@@ -1,0 +1,95 @@
+.aboutPage {
+  width: 100%;
+  padding: 70px 8%;
+}
+
+.aboutHero {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.eyebrow,
+.aboutSection span {
+  color: #c58b35;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.aboutHero h1 {
+  font-size: clamp(36px, 6vw, 65px);
+  line-height: 1.15;
+  margin: 20px 0;
+  color: #171717;
+}
+
+.aboutHero h1 span {
+  display: block;
+  color: #c58b35;
+}
+
+.aboutHero p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  color: #666;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.shopButton {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #c58b35;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.shopButton:hover {
+  background: #a97024;
+  transform: translateY(-2px);
+}
+
+.aboutContent {
+  max-width: 1100px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.aboutSection {
+  padding: 30px;
+  background: #f8f8f8;
+  border-radius: 10px;
+}
+
+.aboutSection h2 {
+  margin: 20px 0 15px;
+  color: #171717;
+  font-size: 23px;
+}
+
+.aboutSection p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .aboutPage {
+    padding: 40px 5%;
+  }
+
+  .aboutContent {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutHero {
+    padding: 45px 10px;
+  }
+}

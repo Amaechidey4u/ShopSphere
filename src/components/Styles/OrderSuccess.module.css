@@ -1,0 +1,268 @@
+.successPage {
+  min-height: 75vh;
+  padding: 70px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #faf8f5;
+}
+
+.successCard {
+  width: 100%;
+  max-width: 750px;
+  padding: 45px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.successIcon {
+  width: 70px;
+  height: 70px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e7f5e9;
+  color: #29964b;
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.successLabel {
+  display: block;
+  color: #c58b45;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.successCard h1 {
+  margin: 15px 0;
+  font-size: 32px;
+  text-align: center;
+}
+
+.successMessage {
+  max-width: 500px;
+  margin: 0 auto;
+  color: #777;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.referenceBox {
+  margin: 30px 0;
+  padding: 20px;
+  background: #faf8f5;
+  border: 1px dashed #c58b45;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.referenceBox span {
+  display: block;
+  margin-bottom: 8px;
+  color: #777;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.referenceBox strong {
+  color: #c58b45;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 35px 0 15px;
+}
+
+.sectionHeading h2,
+.productsSection h2 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.sectionHeading span {
+  color: #777;
+  font-size: 13px;
+}
+
+.orderDetails {
+  padding: 15px 20px;
+  background: #faf8f5;
+  border-radius: 8px;
+}
+
+.orderDetails div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 13px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.orderDetails div:last-child {
+  border-bottom: none;
+}
+
+.orderDetails span {
+  color: #777;
+  font-size: 14px;
+}
+
+.orderDetails strong {
+  max-width: 65%;
+  font-size: 14px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.productsSection {
+  margin-top: 35px;
+}
+
+.productsSection h2 {
+  margin-bottom: 15px;
+}
+
+.productItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.productInfo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.productInfo img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  background: #faf8f5;
+  border-radius: 8px;
+}
+
+.productInfo h3 {
+  margin: 0 0 7px;
+  font-size: 14px;
+}
+
+.productInfo span {
+  color: #777;
+  font-size: 13px;
+}
+
+.productItem > strong {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.totalSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding: 20px 0;
+  border-top: 1px solid #ddd;
+}
+
+.totalSection span {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.totalSection strong {
+  color: #c58b45;
+  font-size: 22px;
+}
+
+.demoNotice {
+  margin: 10px 0 25px;
+  padding: 13px;
+  background: #fff8e9;
+  border-radius: 6px;
+  color: #8a6b35;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.continueShopping {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  padding: 14px 28px;
+  background: #c58b45;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.continueShopping:hover {
+  background: #a87536;
+}
+
+@media (max-width: 600px) {
+  .successPage {
+    padding: 40px 4%;
+  }
+
+  .successCard {
+    padding: 30px 20px;
+  }
+
+  .successCard h1 {
+    font-size: 25px;
+  }
+
+  .sectionHeading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .orderDetails div {
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .orderDetails strong {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .productItem {
+    align-items: flex-start;
+  }
+
+  .productInfo {
+    gap: 10px;
+  }
+
+  .productInfo img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .productInfo h3 {
+    font-size: 12px;
+  }
+
+  .productItem > strong {
+    font-size: 12px;
+  }
+}

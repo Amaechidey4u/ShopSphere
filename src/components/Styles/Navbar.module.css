@@ -1,0 +1,144 @@
+.navBar {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #eeeeee;
+  padding: 20px 5%;
+}
+
+.navContainer {
+  max-width: 1400px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 800;
+  color: #171717;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #d97745;
+}
+
+.navLinks,
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navLinks a,
+.navActions a {
+  font-size: 14px;
+  color: #555555;
+  transition: color 0.3s ease;
+}
+
+.navLinks a:hover,
+.navActions a:hover,
+.navLinks a.active {
+  color: #d97745;
+}
+
+.navLinks a.active {
+  font-weight: 700;
+}
+
+.menuToggle {
+  display: none;
+  background: none;
+  border: 2px solid rgba(0, 255, 255, 0.19);
+  font-size: 26px;
+  cursor: pointer;
+  color: #171717;
+}
+
+.open {
+  display: flex;
+}
+
+.cartLink {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cartBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 50%;
+  background: #c58b45;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+}
+.wishlistLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wishlistBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 50%;
+  background: #c58b45;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .navContainer {
+    flex-wrap: wrap;
+  }
+
+  .menuToggle {
+    display: block;
+  }
+
+  .navLinks {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .navLinks.open {
+    display: flex;
+  }
+
+  .navActions {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navBar {
+    padding: 16px 4%;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .navActions {
+    font-size: 12px;
+  }
+}
