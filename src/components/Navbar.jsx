@@ -3,6 +3,7 @@ import { NavLink } from "react-router-dom";
 import { useCart } from "./Context/useCart";
 import { useWishlist } from "./Context/useWishlist";
 import styles from "./Styles/Navbar.module.css";
+import LOGO from "../assets/SP LOGO.jpg";
 
 function Navbar() {
   const { wishlistItems } = useWishlist();
@@ -19,7 +20,7 @@ function Navbar() {
     <header className={styles.navBar}>
       <div className={styles.navContainer}>
         <NavLink to="/" className={styles.logo} onClick={closeMenu}>
-          ShopSphere<span>.</span>
+          <img src={LOGO} alt="" />
         </NavLink>
 
         <nav className={`${styles.navLinks} ${menuOpen ? styles.open : ""}`}>

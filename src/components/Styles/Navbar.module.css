@@ -13,9 +13,11 @@
   justify-content: space-between;
   gap: 30px;
 }
-
-.logo {
-  font-size: 25px;
+.navContainer img {
+  height: 90px;
+}
+/* .logo {
+  height: 25px;
   font-weight: 800;
   color: #171717;
   white-space: nowrap;
@@ -23,7 +25,7 @@
 
 .logo span {
   color: #d97745;
-}
+} */
 
 .navLinks,
 .navActions {
