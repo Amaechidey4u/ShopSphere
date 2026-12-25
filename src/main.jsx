@@ -3,7 +3,7 @@ import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 
 import App from "./App";
-import "./components/Styles/Global.module.css";
+import "./components/Styles/Global.css";
 
 import { CartProvider } from "./components/Context/CartProvider";
 import { WishlistProvider } from "./components/Context/WishlistProvider";
